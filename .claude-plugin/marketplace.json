@@ -1,0 +1,14 @@
+{
+  "name": "de-ai-web-design",
+  "owner": {
+    "name": "klincaaa"
+  },
+  "plugins": [
+    {
+      "name": "de-ai-web-design",
+      "source": "./",
+      "description": "Audit a finished web page for generic AI-generated design tells and copy cliches and remove them, keeping the site's existing look, layout, brand and SEO unchanged.",
+      "version": "1.0.0"
+    }
+  ]
+}

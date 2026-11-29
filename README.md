@@ -4,6 +4,20 @@ Claude Code skill (plugin) that audits a finished web page for generic AI-genera
 
 ## Install
 
+### npx (recommended)
+
+Requires [Node.js](https://nodejs.org). Run in a terminal:
+
+```
+npx skills add klincaaa/de-ai-web-design
+```
+
+Install for all projects (user-level) instead of the current one:
+
+```
+npx skills add klincaaa/de-ai-web-design -g
+```
+
 ### Claude Code (plugin)
 
 Inside Claude Code, run:
